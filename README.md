@@ -1,4 +1,4 @@
 # programming-lab
-Muntzhir Madi
+Muntzhir Mahdi
 Roll no 26-SET-39
-BS Software Engineering Technologt
+BS Software Engineering Technology
